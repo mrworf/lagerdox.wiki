@@ -12,6 +12,22 @@ The PDFs will not be touched, unless you use the splitter page or manually ask L
 
 Should you ever lose to database, you can recreate it by moving ALL documents into the incoming folder and they will be rescanned. So no information is ever lost (except for metadata created by LagerDox itself, such as categories).
 
+## Typical setup
+
+Recipe:
+* Scanner (preferably ADF with duplex scanning)
+* Linux machine
+    * Samba
+    * Apache
+    * PHP
+    * MySQL
+
+Cooking:
+* Install the software on Linux (see README.md), setup your scanner so it points to the incoming folder of your setup (typically a shared folder on Linux, thus samba). 
+* Launch the monitor script (sorry, not automatic yet)
+* Scan away
+* Look in awe at the shiny, searchable, dated and categorized documents using your web browser.
+
 ## Background
 
 I found the US has a tendency to bury you in paperwork, which is quite annoying. Especially when you need to find something.
