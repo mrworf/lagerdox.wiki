@@ -25,7 +25,7 @@ Recipe:
     * MySQL
 
 Cooking:
-* Install the software on Linux (see README.md), setup your scanner so it points to the incoming folder of your setup (typically a shared folder on Linux, thus samba). 
+* Install the software on Linux (see [[Install]]), setup your scanner so it points to the incoming folder of your setup (typically a shared folder on Linux, thus samba). 
 * Launch the monitor script (sorry, not automatic yet)
 * Scan away
 * Look in awe at the shiny, searchable, dated and categorized documents using your web browser.
