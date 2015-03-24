@@ -21,6 +21,8 @@ Hopefully all the steps are here, if not, let me know.
   Enables use of MySQL from PHP5
 - `apt-get install inotify-tools`
   Allows the monitor.sh script to detect folder changes
+- `apt-get install qrencode`
+  Allows creation of the splitter page
 
 ## Configuration
 Create a new database in MySQL, for example, "lagerdox" and make sure to add
