@@ -1,4 +1,4 @@
-# Welcome to the lagerdox wiki!
+# Welcome to the LagerDox wiki!
 
 LagerDox is a system allowing you store and search for documents. It uses OCR to understand the contents and tries to both categorize (according to your settings) as well as figuring out the date you received the document. Lastly it makes it possible to search all documents with various options.
 
