@@ -6,6 +6,8 @@ LagerDox is a system allowing you store and search for documents. It uses OCR to
 
 It does NOT rely on any cloud functionality, it will scan a folder on your system and add any documents it finds to a LOCAL database and then move the PDF to a folder structure on your system. It also generates thumbs to aid you with visual recognition.
 
+It's quite possible to tie this into solutions such as ownCloud, DropBox, Google Drive or various cool FUSE implementations which use a variety of back end solutions.
+
 ## Integrity
 
 The PDFs will not be touched, unless you use the splitter page or manually ask LagerDox to split a PDF into several parts. Even then it's done by simply slicing the document.
