@@ -2,6 +2,8 @@
 This is a very quick-n-dirty description of getting this system up and running.
 Hopefully all the steps are here, if not, let me know.
 
+Also, for the convenient person, you can just [download this VM](https://drive.google.com/file/d/0B2rnluWKZcapdVpxX0cxVmFOSms/view?usp=sharing) which has all of it up and running
+
 ## Prerequisits
 - `apt-get install tesseract-ocr` 
   Tesseract Optical Character Recognition, the brains of the system
